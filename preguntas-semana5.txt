@@ -1,0 +1,4 @@
+Pregunta 1: Respuesta B
+Pregunta 2: Respuesta GET
+Pregunta 3: Respuesta POST
+Pregunta 4: Respuesta B

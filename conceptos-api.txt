@@ -1,0 +1,5 @@
+La ruta POST /reporte recibe información enviada por el usuario mediante JSON.
+
+Luego responde confirmando que el reporte fue recibido correctamente.
+
+En una aplicación comunitaria puede servir para enviar reportes, alertas o mensajes importantes.

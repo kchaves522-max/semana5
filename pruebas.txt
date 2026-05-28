@@ -1,0 +1,5 @@
+Al ingresar a http://localhost:3000 el navegador muestra el mensaje “Servidor activo”.
+
+Al ingresar a http://localhost:3000/saludo el servidor responde con “Hola comunidad”.
+
+Al ingresar a http://localhost:3000/mensaje/juan el servidor responde con “Hola juan”.
